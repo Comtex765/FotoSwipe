@@ -1,0 +1,3 @@
+// Copia este archivo como Local.xcconfig y pon tu Team ID de Apple
+// (Xcode → Settings → Accounts → tu Apple ID → Team).
+DEVELOPMENT_TEAM = TU_TEAM_ID

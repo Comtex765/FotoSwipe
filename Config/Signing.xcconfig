@@ -1,0 +1,5 @@
+// Firma de FotoSwipe.
+// Tu equipo de Apple va en Config/Local.xcconfig, que no se sube a GitHub.
+// Para crearlo: cp Config/Local.xcconfig.example Config/Local.xcconfig
+DEVELOPMENT_TEAM =
+#include? "Local.xcconfig"
