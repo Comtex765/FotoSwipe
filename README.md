@@ -4,10 +4,10 @@ App personal para iPhone que clasifica las fotos nuevas deslizando, estilo tarje
 
 - **Deslizar a la derecha →** la foto va a tu álbum general (el que muestran los widgets en la Mac).
 - **Deslizar a la izquierda ←** no va a General.
-- **✨ Sugerencia** (debajo de la foto): a dónde la mandaría la IA y por qué, por ejemplo "General + Mascotas · Parece un perro". **Aceptar** la manda ahí. Ver [Sugerencias con IA](#sugerencias-con-ia).
+- **Sugerencia** (debajo de la foto): a dónde la mandaría la IA y por qué, por ejemplo "General + Mascotas · Parece un perro". **Aceptar** la manda ahí. Ver [Sugerencias con IA](#sugerencias-con-ia).
 - **Botones de álbumes** debajo de la foto (Mascotas, Cámara…): tócalos antes de deslizar y la foto también se guarda ahí. Funcionan hacia los dos lados: a la izquierda con "Mascotas" marcado, va **solo** a Mascotas. Los que más usas se van poniendo primero; "Más álbumes" tiene buscador.
-- **↶ Deshacer**: devuelve la última foto, la saca de los álbumes donde la puso la app y la devuelve a WhatsApp si la había sacado.
-- **🗑 Borrar**: va a "Eliminado recientemente" (30 días) en el iPhone, iCloud y la Mac; iOS pide confirmación. **No** la borra de Google Fotos: Google no deja que otras apps borren ahí (su API no tiene forma de borrar). Por eso la foto queda en la lista **"Borrar en Google Fotos"** (aviso arriba de la tarjeta), con miniatura y fecha, para que la busques y la borres en Google Fotos y luego la marques con ✓.
+- **Deshacer**: devuelve la última foto, la saca de los álbumes donde la puso la app y la devuelve a WhatsApp si la había sacado.
+- **Borrar**: va a "Eliminado recientemente" (30 días) en el iPhone, iCloud y la Mac; iOS pide confirmación. **No** la borra de Google Fotos: Google no deja que otras apps borren ahí (su API no tiene forma de borrar). Por eso la foto queda en la lista **"Borrar en Google Fotos"** (aviso arriba de la tarjeta), con miniatura y fecha, para que la busques y la borres en Google Fotos y luego la marques como hecha.
 - **Tocar la foto**: la muestra completa, sin recortar.
 
 Qué fotos aparecen: las tomadas desde la fecha que elijas al configurar, más cualquier foto que llegue después a tu iPhone, aunque tenga fecha vieja (por ejemplo, por AirDrop). No aparecen las que ya están en tu álbum general ni las que ya revisaste.
@@ -30,7 +30,7 @@ FotoSwipe mira cada foto con la IA de Apple que trae el iPhone (Vision). Todo pa
 - De lo que vas clasificando: cada foto pasa a ser un ejemplo más.
 - Para lo demás (WhatsApp, descargas, memes), si casi nunca las mandas a General, sugiere saltarlas.
 
-Los álbumes sugeridos se marcan solos con ✨; si tocas un botón, la IA ya no cambia los de esa foto. Si prefieres marcarlos tú, apaga **Marcar solos los álbumes sugeridos**. "Volver a aprender de mis álbumes" sirve si reorganizaste tus álbumes en la app Fotos.
+Los álbumes sugeridos se marcan solos; si tocas un botón, la IA ya no cambia los de esa foto. Si prefieres marcarlos tú, apaga **Marcar solos los álbumes sugeridos**. "Volver a aprender de mis álbumes" sirve si reorganizaste tus álbumes en la app Fotos.
 
 En el simulador de la Mac la IA no funciona (no tiene el chip de IA del iPhone); en tu iPhone sí.
 
